@@ -1,0 +1,21 @@
+# Core dependencies
+pandas==2.2.2
+numpy==1.26.4
+matplotlib==3.8.4
+seaborn==0.13.2
+scikit-learn==1.5.0
+scipy==1.13.1
+
+# For spatio-temporal modeling (optional)
+networkx==3.3
+torch==2.3.0
+torchvision==0.18.0
+
+# Jupyter support
+notebook==7.2.0
+ipykernel==6.29.4
+jupyterlab==4.2.1
+
+# Utility
+tqdm==4.66.4
+python-dateutil==2.9.0.post0
